@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "CheckIt",
+  "version": "1.0",
+  "description": "최저가 비교 익스텐션입니다.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.11st.co.kr/*",
+        "https://*.coupang.com/*",
+        "https://*.gmarket.co.kr/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
